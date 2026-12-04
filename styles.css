@@ -1,0 +1,22 @@
+main{
+    text-align:center;
+}
+
+body{
+    margin:0;
+}
+
+.soul{
+    background-color:burlywood;
+    padding:10px;
+}
+
+.animal{
+    background-color:rgba(0, 0, 0, 0.84);
+    color:gray;
+    padding:10px;
+}
+
+img{
+    max-width:100%;
+}
